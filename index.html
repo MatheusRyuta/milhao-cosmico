@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milhão Cósmico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>🚀 Milhão Cósmico</h1>
+
+    <!-- Tela inicial -->
+    <section id="tela-inicio">
+      <p>Responda 10 perguntas de ciência e natureza (em inglês) e chegue a R$ 1 milhão.</p>
+      <p>Errou, perde tudo. Se tiver dúvida, pare e leve o prêmio.</p>
+      <button id="btn-comecar">Começar</button>
+      <p id="aviso"></p>
+    </section>
+
+    <!-- Tela das perguntas -->
+    <section id="tela-jogo" class="escondido">
+      <div class="placar">
+        <span id="numero"></span>
+        <span id="premio"></span>
+      </div>
+      <p id="valendo"></p>
+      <h2 id="pergunta" lang="en"></h2>
+      <div id="alternativas" lang="en"></div>
+      <p id="retorno"></p>
+      <button id="btn-proxima" class="escondido">Próxima</button>
+      <button id="btn-parar" class="secundario">Parar</button>
+    </section>
+
+    <!-- Tela de resultado -->
+    <section id="tela-final" class="escondido">
+      <h2 id="titulo-final"></h2>
+      <p id="resumo"></p>
+      <button id="btn-reiniciar">Jogar de novo</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
